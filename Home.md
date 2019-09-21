@@ -11,7 +11,7 @@ In order to ensure you have a smooth start to learning the curriculum, please fo
 - [Hello World within Jupyter Notebook](#hello-world)
 - [Pandas Fundamentals](#pandas-fundamentals)
 - [Numpy Fundamentals](#numpy-fundamentals)
-- [Data Visulizations)(#data-visualizations)
+- [Data Visualizations)(#data-visualizations)
 - [Github Fundamentals](#github-fundamentals)
 
 ## Hello World
