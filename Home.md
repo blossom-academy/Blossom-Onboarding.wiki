@@ -13,3 +13,6 @@ In order to ensure you have a smooth start to learning the curriculum, please fo
 - [Pandas DataFrames](#pandas-dataframes)
 - [Numpy Fundamentals](#numpy-fundamentals)
 
+## Hello World
+In this course, we will be development code and algorithms within Jupyter notebook.  In the following tutorial, you will learn how to run jupyter notebook starting with a simple **hello world** program script.  Follow the instructions within the following link:
+- [Hello World tutorial](https://www.youtube.com/watch?v=CwFq3YDU6_Y)
