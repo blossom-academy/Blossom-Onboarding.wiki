@@ -29,4 +29,7 @@ The code associated with each video can be found within the following **github**
 - [Numpy Tutorials](https://www.youtube.com/watch?v=rN0TREj8G7U&list=PLeo1K3hjS3uset9zIVzJWqplaWBiacTEU)
 
 ## Github Fundamentals
+**Github** will be a critical component to this course.  It will help you build your digital profile as it relates to the code/projects you develop and is a great way to store version of your code.  In order to install **git** on your computer, follow the instructions below depending on if you have either a Mac or a PC:
+- [Github Mac Installation](https://www.youtube.com/watch?v=hAidiBnEMEM)
+- [Github PC Installation](https://www.youtube.com/watch?v=DqtNItnPPds)
 
