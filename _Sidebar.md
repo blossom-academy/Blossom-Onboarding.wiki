@@ -1,5 +1,5 @@
 ### Home
-- [Blossom Onboarding](https://github.com/blossom-academy/Blossom-Onboarding/wiki#github-fundamentals)
+- [Blossom Onboarding](https://github.com/blossom-academy/Blossom-Onboarding/wiki)
 
 ### Installation Resources
 [Jupyter Notebook Setup - Mac](https://adityashrm21.github.io/Setting-Up-Jupyter/)
