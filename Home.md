@@ -18,7 +18,7 @@ In this course, we will be development code and algorithms within **Jupyter note
 - [Hello World tutorial](https://www.youtube.com/watch?v=CwFq3YDU6_Y)
 
 ## Pandas Fundamentals
-**Pandas** is an important library within python that allows you to manipulate data in various ways.  It is extremely powerful and extends features within Microsoft's Excel such that data manipulation can be performed seamlessly with very few lines of code. In the following series of videos, you will be introduced to important concepts using pandas dataframes such as reading/writing csv files, data wrangling, data cleansing, and data imputation.  The series of videos can be found below:
+**Pandas** is an important library within python that allows you to manipulate data in various ways.  It is extremely powerful and extends features within **Microsoft's Excel** such that data manipulation can be performed seamlessly with very few lines of code. In the following series of videos, you will be introduced to important concepts using pandas dataframes such as reading/writing csv files, data wrangling, data cleansing, and data imputation.  The series of videos can be found below:
 - [Pandas Tutorials](https://www.youtube.com/watch?v=CmorAWRsCAw&list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy)
 
 The code associated with each video can be found within the following **github** folders accordingly.  Each video tutorial number above is associated with the number of the folder where the code resides:
