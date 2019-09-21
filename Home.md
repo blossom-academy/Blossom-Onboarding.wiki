@@ -10,22 +10,23 @@ In order to ensure you have a smooth start to learning the curriculum, please fo
 ## Table of Contents
 - [Hello World within Jupyter Notebook](#hello-world)
 - [Pandas Fundamentals](#pandas-fundamentals)
-- [Pandas DataFrames](#pandas-dataframes)
 - [Numpy Fundamentals](#numpy-fundamentals)
 - [Github Fundamentals](#github-fundamentals)
 
 ## Hello World
-In this course, we will be development code and algorithms within Jupyter notebook.  In the following tutorial, you will learn how to run jupyter notebook starting with a simple **hello world** program script.  Follow the instructions within the following link:
+In this course, we will be development code and algorithms within **Jupyter notebook**.  In the following tutorial, you will learn how to run **jupyter notebook** starting with a simple **hello world** program script.  Follow the instructions within the following link:
 - [Hello World tutorial](https://www.youtube.com/watch?v=CwFq3YDU6_Y)
 
 ## Pandas Fundamentals
-Pandas is an important library within python that allows you to manipulate data in various ways.  It is extremely powerful and extends features within Microsoft's Excel such that data manipulation can be performed seamlessly with very few lines of code. In the following series of videos, you will be introduced to important concepts using pandas dataframes such as reading/writing csv files, data wrangling, data cleansing, and data imputation.  The series of videos can be found below:
+**Pandas** is an important library within python that allows you to manipulate data in various ways.  It is extremely powerful and extends features within Microsoft's Excel such that data manipulation can be performed seamlessly with very few lines of code. In the following series of videos, you will be introduced to important concepts using pandas dataframes such as reading/writing csv files, data wrangling, data cleansing, and data imputation.  The series of videos can be found below:
 - [Pandas Tutorials](https://www.youtube.com/watch?v=CmorAWRsCAw&list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy)
 
-The code associated with each video can be found within the following github folders accordingly.  Each video tutorial number above is associated with the number of the folder where the code resides:
+The code associated with each video can be found within the following **github** folders accordingly.  Each video tutorial number above is associated with the number of the folder where the code resides:
 - [Pandas Tutorials Github Code](https://github.com/codebasics/py/tree/master/pandas)
 
 ## Numpy Fundamentals
+**Numpy** is a library for the Python programming language, adding support for large, **multi-dimensional arrays** and **matrices**, along with a large collection of high-level mathematical functions to operate on these arrays.  The series of videos can be found below and can be ran within jupyter notebook similar to the pandas fundamentals tutorials:
+- [Numpy Tutorials](https://www.youtube.com/watch?v=rN0TREj8G7U&list=PLeo1K3hjS3uset9zIVzJWqplaWBiacTEU)
 
 ## Github Fundamentals
 
