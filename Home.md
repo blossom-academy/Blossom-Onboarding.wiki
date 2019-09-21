@@ -38,3 +38,6 @@ The code associated with each video can be found within the following **github**
 - [Github Mac Installation](https://www.youtube.com/watch?v=hAidiBnEMEM)
 - [Github PC Installation](https://www.youtube.com/watch?v=DqtNItnPPds)
 
+After installing Github, the next series of videos will walk you through typical workflows within git as well as the types of commands you will frequently be using to store your work on Github:
+- [Github Tutorials](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
+
