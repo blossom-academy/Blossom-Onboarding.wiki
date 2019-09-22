@@ -1,7 +1,7 @@
 Blossom Onboarding
 ==================
 
-**Blossom Academy** is pleased to welcome you to the beginning of our 2019 fall cohort.  The cohort will be divided into two discipline tracks: **Data Science** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.
+**Blossom Academy** is pleased to welcome you to the beginning of our 2019 fall cohort.  The cohort will be divided into two discipline tracks: **Data Science** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.  Training will take place starting September 30th, 2019 through December 20th, 2019.
 
 In order to ensure you have a smooth start to learning the curriculum, please follow the on-boarding activities described below in order to setup your computers with the appropriate development environment:
 - If you have a **Mac computer**, follow the instructions here: [Anaconda Mac Setup](https://adityashrm21.github.io/Setting-Up-Jupyter/)
@@ -40,4 +40,3 @@ The code associated with each video can be found within the following **github**
 
 After installing Github, the next series of videos will walk you through typical workflows within git as well as the types of commands you will frequently be using to store your work on Github:
 - [Github Tutorials](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
-
