@@ -7,6 +7,10 @@ In order to ensure you have a smooth start to learning the curriculum, please fo
 - If you have a **Mac computer**, follow the instructions here: [Anaconda Mac Setup](https://adityashrm21.github.io/Setting-Up-Jupyter/)
 - If you have a **Windows pc/laptop**, follow the instructions here: [Anaconda Windows Setup](https://docs.anaconda.com/anaconda/install/windows/)
 
+The course syllabus for both the Data Science and Data Engineering tracks can be found below:
+- [Data Science Syllabus](https://docs.google.com/document/d/1ngVZx24hL6eF0Vh1y9cSPe_rvnS0SiLHs12q7Hnjol4/edit)
+- [Data Engineering Syllabus](https://docs.google.com/document/d/1nlGNYKXZQHPTxE2R7Qf50bLnBN2KAdWKcAYswVF-ZxI/edit?usp=sharing)
+
 ## Table of Contents
 - [Hello World within Jupyter Notebook](#hello-world)
 - [Pandas Fundamentals](#pandas-fundamentals)
