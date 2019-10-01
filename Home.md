@@ -15,7 +15,7 @@ The course syllabus for both the Data Science and Data Engineering tracks can be
 - [Hello World within Jupyter Notebook](#hello-world)
 - [Pandas Fundamentals](#pandas-fundamentals)
 - [Numpy Fundamentals](#numpy-fundamentals)
-- [Data Visualizations](#data-visualizations)
+- [Data Visualization](#data-visualization)
 - [Github Fundamentals](#github-fundamentals)
 
 ## Hello World
@@ -33,7 +33,7 @@ The code associated with each video can be found within the following **github**
 **Numpy** is a library for the Python programming language, adding support for large, **multi-dimensional arrays** and **matrices**, along with a large collection of high-level mathematical functions to operate on these arrays.  The series of videos can be found below and can be ran within jupyter notebook similar to the pandas fundamentals tutorials:
 - [Numpy Tutorials](https://www.youtube.com/watch?v=rN0TREj8G7U&list=PLeo1K3hjS3uset9zIVzJWqplaWBiacTEU)
 
-## Data Visualizations
+## Data Visualization
 **Data Visualization** is an important step within the Data Science process.  Fitting within the context of **Exploratory Data Analysis (EDA)**, it allows you to quickly understand characteristics and visualize patterns within the data that would otherwise be difficult to conclude from looking purely at numbers in a spreadsheet.  The following video will introduce you to a python package called **Seaborn**:
 - [Data Visualization - Seaborn](https://www.youtube.com/watch?v=TLdXM0A7SR8)
 
