@@ -50,7 +50,8 @@ The code associated with each video can be found within the following **github**
 ## Github Fundamentals
 **Github** will be a critical component to this course.  It will help you build your digital profile as it relates to the code/projects you develop and is a great way to store version of your code.  In order to install **git** on your computer, follow the instructions below depending on if you have either a Mac or a PC:
 - [Github Mac Installation](https://www.youtube.com/watch?v=hAidiBnEMEM)
-- [Github PC Installation](https://www.youtube.com/watch?v=DqtNItnPPds)
+- [Github Linux Installation](https://www.youtube.com/watch?v=yHpAxdBt3Rc)
+- [Github Windows Installation](https://www.youtube.com/watch?v=DqtNItnPPds)
 
 After installing Github, the next series of videos will walk you through typical workflows within git as well as the types of commands you will frequently be using to store your work on Github:
 - [Github Tutorials](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
