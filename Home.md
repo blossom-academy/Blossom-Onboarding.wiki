@@ -1,14 +1,14 @@
 Blossom Onboarding
 ==================
 
-**Blossom Academy** is pleased to welcome you to the beginning of our 2020 winter cohort.  The cohort will be divided into two discipline tracks: **Data Science** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.  Training will take place starting February 3rd, 2020 through April 25th, 2020.
+**Blossom Academy** is pleased to welcome you to the beginning of our 2020 winter cohort.  The cohort will be divided into two discipline tracks: **Machine Learning Engineering** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.  Training will take place starting February 3rd, 2020 through April 25th, 2020.
 
 In order to ensure you have a smooth start to learning the curriculum, please follow the on-boarding activities described below in order to setup your computers with the appropriate development environment:
 
 ### Anaconda
 - If you have a **Mac computer**, follow the instructions here: [Anaconda Mac Setup](https://adityashrm21.github.io/Setting-Up-Jupyter/)
-- If you have a **Windows pc/laptop**, follow the instructions here: [Anaconda Windows Setup](https://docs.anaconda.com/anaconda/install/windows/)
-- If you have a **Linux pc/laptop**, follow the instructions here(up to setp 8): [Anaconda Linux Setup](https://www.digitalocean.com/community/tutorials/how-to-install-anaconda-on-ubuntu-18-04-quickstart)
+- If you have a **Windows computer**, follow the instructions here: [Anaconda Windows Setup](https://docs.anaconda.com/anaconda/install/windows/)
+- If you have a **Linux computer**, follow the instructions here(up to setp 8): [Anaconda Linux Setup](https://www.digitalocean.com/community/tutorials/how-to-install-anaconda-on-ubuntu-18-04-quickstart)
 
 ### Git
 Setup git on your computer [Git Setup](https://www.digitalocean.com/community/tutorials/how-to-contribute-to-open-source-getting-started-with-git)
@@ -18,7 +18,7 @@ Setup git on your computer [Git Setup](https://www.digitalocean.com/community/tu
 
 ### Syllabus
 The course syllabus for both the Data Science and Data Engineering tracks can be found below:
-- [Data Science Syllabus](https://docs.google.com/document/d/1ngVZx24hL6eF0Vh1y9cSPe_rvnS0SiLHs12q7Hnjol4/edit)
+- [Machine Learning Engineering Syllabus](https://docs.google.com/document/d/1ngVZx24hL6eF0Vh1y9cSPe_rvnS0SiLHs12q7Hnjol4/edit)
 - [Data Engineering Syllabus](https://docs.google.com/document/d/1nlGNYKXZQHPTxE2R7Qf50bLnBN2KAdWKcAYswVF-ZxI/edit?usp=sharing)
 
 ## Table of Contents
