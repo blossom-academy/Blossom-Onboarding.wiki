@@ -16,11 +16,6 @@ Setup git on your computer [Git Setup](https://www.digitalocean.com/community/tu
 ### Python virtual environments
 [Python Virtual Env](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-ubuntu-16-04)
 
-### Syllabus
-The course syllabus for both the Data Science and Data Engineering tracks can be found below:
-- [Machine Learning Engineering Syllabus](https://docs.google.com/document/d/1ngVZx24hL6eF0Vh1y9cSPe_rvnS0SiLHs12q7Hnjol4/edit)
-- [Data Engineering Syllabus](https://docs.google.com/document/d/1nlGNYKXZQHPTxE2R7Qf50bLnBN2KAdWKcAYswVF-ZxI/edit?usp=sharing)
-
 ## Table of Contents
 - [Hello World within Jupyter Notebook](#hello-world)
 - [Pandas Fundamentals](#pandas-fundamentals)
