@@ -1,7 +1,7 @@
 Blossom Onboarding
 ==================
 
-**Blossom Academy** is pleased to welcome you to the beginning of our 2020 winter cohort.  The cohort will be divided into two discipline tracks: **Machine Learning Engineering** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.  Training will take place starting February 3rd, 2020 through April 25th, 2020.
+**Blossom Academy** is pleased to welcome you to the beginning of our 2020 spring cohort.  The cohort will be divided into two discipline tracks: **Machine Learning Engineering** and **Data Engineering**.  Within these disciplines, there will be subgroups among students.  Please contact the **student success lead** to confirm which subgroup you have been assigned.  Training will take place starting February 3rd, 2020 through April 25th, 2020.
 
 In order to ensure you have a smooth start to learning the curriculum, please follow the on-boarding activities described below in order to setup your computers with the appropriate development environment:
 
