@@ -50,3 +50,8 @@ The code associated with each video can be found within the following **github**
 
 After installing Github, the next series of videos will walk you through typical workflows within git as well as the types of commands you will frequently be using to store your work on Github:
 - [Github Tutorials](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
+
+### Syllabus
+The course syllabus for both the Data Science and Data Engineering tracks can be found below:
+- [Machine Learning Engineering Syllabus](https://docs.google.com/document/d/1ufj7DYN3NaDQvrksASGs7p0jokZRX6U-SW3YJ15pweE)
+- [Data Engineering Syllabus](https://docs.google.com/document/d/19ZPI4nDnwQfe4InQUrPfJxX0DNdqk57nLcuaQRyqJ-U)
