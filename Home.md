@@ -54,4 +54,4 @@ After installing Github, the next series of videos will walk you through typical
 ### Syllabus
 The course syllabus for both the Data Science and Data Engineering tracks can be found below:
 - [Machine Learning Engineering Syllabus](https://docs.google.com/document/d/1GgWfJywALBWrBgy6ypInQtnZB3nhHlS12t1D1hyFu0E/)
-- [Data Engineering Syllabus](https://docs.google.com/document/d/19ZPI4nDnwQfe4InQUrPfJxX0DNdqk57nLcuaQRyqJ-U)
+- [Data Engineering Syllabus](https://docs.google.com/document/d/1ufj7DYN3NaDQvrksASGs7p0jokZRX6U-SW3YJ15pweE/)
